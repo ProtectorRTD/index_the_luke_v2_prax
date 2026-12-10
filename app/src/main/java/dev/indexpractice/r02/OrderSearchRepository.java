@@ -56,14 +56,21 @@ public class OrderSearchRepository {
                 .single();
     }
 
-    /** The order with this number. People type it as they see it on the invoice, e.g. "#830947". */
+    /**
+     * The order with this number. People type it as they see it on the invoice, e.g. "#830947".
+     * Compare the column itself with a number, so the primary key can be used; text that is not an order
+     * number in its canonical form (digits, no leading zero) matches nothing, as before.
+     */
     public List<OrderHit> byNumber(String number) {
+        if (!number.matches("[1-9][0-9]{0,17}")) {
+            return List.of();
+        }
         return jdbc.sql("""
                 SELECT id, customer_id, status, created_at, total
                 FROM orders
-                WHERE CAST(id AS text) = :number
+                WHERE id = :id
                 """)
-                .param("number", number)
+                .param("id", Long.parseLong(number))
                 .query(ORDER)
                 .list();
     }
