@@ -25,8 +25,14 @@ jobs:
         run: docker compose --profile tools run --rm -T lab seed --scale s
 
       - name: Start the shop
+        # Maven Central sometimes answers 429 Too Many Requests to CI runners: retry the build.
         run: |
-          docker compose up -d --build app
+          for attempt in 1 2 3; do
+            docker compose build app && break
+            [ "$attempt" = 3 ] && exit 1
+            echo "Build failed, retrying in $((attempt * 30)) s"; sleep $((attempt * 30))
+          done
+          docker compose up -d app
           docker compose --profile tools run --rm -T lab wait
 
       # main must stay untouched (every release "not started"); reference must pass everything;
