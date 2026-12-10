@@ -1,0 +1,10 @@
+endpoints:
+  user-purchases:
+    pages: {s: 60, m: 60}
+    statements: 1
+  user-timeline:
+    pages: {s: 40, m: 40}
+    statements: 1
+  daily-numbers:
+    pages: {s: 150, m: 1500}
+    statements: 1

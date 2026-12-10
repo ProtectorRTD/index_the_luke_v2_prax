@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Activity of user ' + ${userId})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <p><a th:href="@{/customers/{id}(id=${userId})}">← Customer page</a> · <a href="/activity/daily">Daily numbers</a></p>
+  <h1>Activity of user <span th:text="${userId}"></span></h1>
+
+  <h2>Last purchases</h2>
+  <table>
+    <tr><th>Event</th><th>When</th><th>Page</th></tr>
+    <tr th:each="e : ${purchases}">
+      <td th:text="${e.id}"></td>
+      <td th:text="${#temporals.format(e.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+      <td th:text="${e.page}"></td>
+    </tr>
+    <tr th:if="${purchases.isEmpty()}"><td colspan="3" class="quiet">No purchases.</td></tr>
+  </table>
+
+  <h2>Timeline</h2>
+  <form method="get">
+    <label>From <input type="date" name="from" th:value="${from}"></label>
+    <label>To <input type="date" name="to" th:value="${to}"></label>
+    <button type="submit">Show</button>
+  </form>
+  <table>
+    <tr><th>Event</th><th>When</th><th>Type</th><th>Page</th></tr>
+    <tr th:each="e : ${timeline}">
+      <td th:text="${e.id}"></td>
+      <td th:text="${#temporals.format(e.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+      <td th:text="${e.type}"></td>
+      <td th:text="${e.page}"></td>
+    </tr>
+    <tr th:if="${timeline.isEmpty()}"><td colspan="4" class="quiet">Nothing in this period.</td></tr>
+  </table>
+</main>
+</body>
+</html>

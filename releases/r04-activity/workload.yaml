@@ -1,0 +1,25 @@
+# What the checker sends to the shop for this release.
+# params: SQL that returns one row per request; {0}, {1}, ... in path take its columns.
+# weight: how often real users hit the endpoint; the score is the weighted sum of pages per request.
+endpoints:
+  - name: user-purchases
+    path: /api/users/{0}/purchases
+    weight: 40
+    # Heavy users (low ids, about a thousand events each) and ordinary ones.
+    params: |
+      SELECT u FROM unnest(ARRAY[1, 7, 64, 500, 999, 1000, 1001, 5000, 50000, 99999]) u
+
+  - name: user-timeline
+    path: /api/users/{0}/events?from={1}&to={2}
+    weight: 20
+    params: |
+      SELECT u, d::date, (d + 6)::date
+      FROM unnest(ARRAY[1, 64, 999, 5000, 99999]) u,
+           unnest(ARRAY[date '2025-03-03', date '2025-09-15']) d
+      ORDER BY 1, 2
+
+  - name: daily-numbers
+    path: /api/activity/daily?date={0}
+    weight: 40
+    params: |
+      SELECT (date '2025-01-06' + 35 * g)::date FROM generate_series(0, 9) g
