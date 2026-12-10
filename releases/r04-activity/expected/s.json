@@ -1,0 +1,1605 @@
+{
+ "daily-numbers": {
+  "/api/activity/daily?date=2025-01-06": {
+   "body": {
+    "date": "2025-01-06",
+    "events": 5479,
+    "users": 3630
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-02-10": {
+   "body": {
+    "date": "2025-02-10",
+    "events": 5479,
+    "users": 3645
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-03-17": {
+   "body": {
+    "date": "2025-03-17",
+    "events": 5480,
+    "users": 3618
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-04-21": {
+   "body": {
+    "date": "2025-04-21",
+    "events": 5480,
+    "users": 3545
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-05-26": {
+   "body": {
+    "date": "2025-05-26",
+    "events": 5479,
+    "users": 3654
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-06-30": {
+   "body": {
+    "date": "2025-06-30",
+    "events": 5479,
+    "users": 3607
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-08-04": {
+   "body": {
+    "date": "2025-08-04",
+    "events": 5479,
+    "users": 3657
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-09-08": {
+   "body": {
+    "date": "2025-09-08",
+    "events": 5479,
+    "users": 3640
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-10-13": {
+   "body": {
+    "date": "2025-10-13",
+    "events": 5480,
+    "users": 3642
+   },
+   "status": 200
+  },
+  "/api/activity/daily?date=2025-11-17": {
+   "body": {
+    "date": "2025-11-17",
+    "events": 5480,
+    "users": 3624
+   },
+   "status": 200
+  }
+ },
+ "user-purchases": {
+  "/api/users/1/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-12-25T15:25:00Z",
+     "id": 1965165,
+     "page": "/p/314",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-16T13:39:00Z",
+     "id": 1915446,
+     "page": "/p/661",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-30T14:11:00Z",
+     "id": 1827897,
+     "page": "/p/338",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-19T11:28:00Z",
+     "id": 1767004,
+     "page": "/p/59",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-18T22:11:00Z",
+     "id": 1763971,
+     "page": "/p/452",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-18T15:06:00Z",
+     "id": 1762355,
+     "page": "/p/483",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-13T01:37:00Z",
+     "id": 1731877,
+     "page": "/p/238",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-07T21:02:00Z",
+     "id": 1703436,
+     "page": "/p/929",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-06T12:52:00Z",
+     "id": 1696091,
+     "page": "/p/84",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-21T13:45:00Z",
+     "id": 1608621,
+     "page": "/p/773",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-13T05:52:00Z",
+     "id": 1562987,
+     "page": "/p/251",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-04T09:05:00Z",
+     "id": 1514403,
+     "page": "/p/207",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-25T04:48:00Z",
+     "id": 1464112,
+     "page": "/p/996",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-10T14:34:00Z",
+     "id": 1384149,
+     "page": "/p/188",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-04T21:40:00Z",
+     "id": 1352894,
+     "page": "/p/851",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-30T08:08:00Z",
+     "id": 1322408,
+     "page": "/p/195",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-17T00:50:00Z",
+     "id": 1249507,
+     "page": "/p/158",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-23T18:38:00Z",
+     "id": 1116583,
+     "page": "/p/232",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-23T12:29:00Z",
+     "id": 1115179,
+     "page": "/p/818",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-12T09:20:00Z",
+     "id": 1054189,
+     "page": "/p/65",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/1000/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-12-29T13:05:00Z",
+     "id": 1986549,
+     "page": "/p/65",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-27T01:04:00Z",
+     "id": 1972848,
+     "page": "/p/51",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-23T17:32:00Z",
+     "id": 1954691,
+     "page": "/p/204",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-04T10:35:00Z",
+     "id": 1848994,
+     "page": "/p/712",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-04T03:10:00Z",
+     "id": 1682915,
+     "page": "/p/59",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-02T23:53:00Z",
+     "id": 1676689,
+     "page": "/p/686",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-27T01:40:00Z",
+     "id": 1638738,
+     "page": "/p/25",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-09T06:50:00Z",
+     "id": 1541288,
+     "page": "/p/128",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-30T09:43:00Z",
+     "id": 1322768,
+     "page": "/p/511",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-22T10:49:00Z",
+     "id": 1279183,
+     "page": "/p/798",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-05T14:57:00Z",
+     "id": 1186978,
+     "page": "/p/621",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-03T05:51:00Z",
+     "id": 1173940,
+     "page": "/p/322",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-02T09:54:00Z",
+     "id": 1169387,
+     "page": "/p/700",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-14T07:57:00Z",
+     "id": 1064832,
+     "page": "/p/375",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-10T23:17:00Z",
+     "id": 1046412,
+     "page": "/p/519",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-06T18:46:00Z",
+     "id": 1023464,
+     "page": "/p/850",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-01T09:40:00Z",
+     "id": 993989,
+     "page": "/p/644",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-06-28T14:46:00Z",
+     "id": 978715,
+     "page": "/p/264",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-06-27T12:25:00Z",
+     "id": 972698,
+     "page": "/p/44",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-06-27T02:04:00Z",
+     "id": 970336,
+     "page": "/p/324",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/1001/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-02-02T10:29:00Z",
+     "id": 177736,
+     "page": "/p/758",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/500/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-12-31T07:41:00Z",
+     "id": 1996275,
+     "page": "/p/798",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-31T04:23:00Z",
+     "id": 1995524,
+     "page": "/p/359",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-28T17:45:00Z",
+     "id": 1982138,
+     "page": "/p/700",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-23T08:26:00Z",
+     "id": 1952614,
+     "page": "/p/827",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-14T20:56:00Z",
+     "id": 1906151,
+     "page": "/p/719",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-07T20:33:00Z",
+     "id": 1867706,
+     "page": "/p/420",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-01T08:56:00Z",
+     "id": 1832177,
+     "page": "/p/343",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-28T16:50:00Z",
+     "id": 1817543,
+     "page": "/p/9",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-25T00:14:00Z",
+     "id": 1797316,
+     "page": "/p/578",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-22T11:14:00Z",
+     "id": 1783388,
+     "page": "/p/156",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-20T23:03:00Z",
+     "id": 1775129,
+     "page": "/p/16",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-18T00:41:00Z",
+     "id": 1759062,
+     "page": "/p/286",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-31T01:55:00Z",
+     "id": 1660712,
+     "page": "/p/878",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-13T05:55:00Z",
+     "id": 1562997,
+     "page": "/p/472",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-08T12:56:00Z",
+     "id": 1537202,
+     "page": "/p/848",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-06T13:16:00Z",
+     "id": 1526320,
+     "page": "/p/825",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-06T06:51:00Z",
+     "id": 1524855,
+     "page": "/p/416",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-30T23:29:00Z",
+     "id": 1495775,
+     "page": "/p/758",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-25T22:34:00Z",
+     "id": 1468169,
+     "page": "/p/194",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-20T14:46:00Z",
+     "id": 1438989,
+     "page": "/p/440",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/5000/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-11-04T20:54:00Z",
+     "id": 1686967,
+     "page": "/p/451",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/50000/purchases": {
+   "body": [],
+   "status": 200
+  },
+  "/api/users/64/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-12-28T19:34:00Z",
+     "id": 1982553,
+     "page": "/p/274",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-27T14:05:00Z",
+     "id": 1975820,
+     "page": "/p/872",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-17T05:15:00Z",
+     "id": 1919008,
+     "page": "/p/350",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-27T18:56:00Z",
+     "id": 1812542,
+     "page": "/p/711",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-06T02:32:00Z",
+     "id": 1693730,
+     "page": "/p/392",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-05T18:41:00Z",
+     "id": 1691937,
+     "page": "/p/854",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-01T17:53:00Z",
+     "id": 1669840,
+     "page": "/p/365",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-01T09:06:00Z",
+     "id": 1667834,
+     "page": "/p/213",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-31T20:29:00Z",
+     "id": 1664952,
+     "page": "/p/606",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-31T14:14:00Z",
+     "id": 1663525,
+     "page": "/p/128",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-25T01:05:00Z",
+     "id": 1627645,
+     "page": "/p/525",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-17T16:06:00Z",
+     "id": 1587239,
+     "page": "/p/138",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-08T20:22:00Z",
+     "id": 1374513,
+     "page": "/p/800",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-02T02:20:00Z",
+     "id": 1337520,
+     "page": "/p/583",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-21T06:21:00Z",
+     "id": 1272684,
+     "page": "/p/862",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-11T07:18:00Z",
+     "id": 1218106,
+     "page": "/p/520",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-02T00:02:00Z",
+     "id": 1167133,
+     "page": "/p/910",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-30T16:00:00Z",
+     "id": 1154338,
+     "page": "/p/90",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-29T13:57:00Z",
+     "id": 1148394,
+     "page": "/p/551",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-20T07:48:00Z",
+     "id": 1097675,
+     "page": "/p/514",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/7/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-12-21T22:03:00Z",
+     "id": 1944763,
+     "page": "/p/487",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-17T05:21:00Z",
+     "id": 1919032,
+     "page": "/p/121",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-16T16:15:00Z",
+     "id": 1916039,
+     "page": "/p/917",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-16T06:15:00Z",
+     "id": 1913756,
+     "page": "/p/806",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-15T01:19:00Z",
+     "id": 1907152,
+     "page": "/p/81",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-07T04:11:00Z",
+     "id": 1863970,
+     "page": "/p/844",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-01T13:38:00Z",
+     "id": 1833253,
+     "page": "/p/858",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-30T03:54:00Z",
+     "id": 1825551,
+     "page": "/p/631",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-22T08:58:00Z",
+     "id": 1782871,
+     "page": "/p/27",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-19T18:20:00Z",
+     "id": 1768572,
+     "page": "/p/657",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-08T22:28:00Z",
+     "id": 1709242,
+     "page": "/p/70",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-29T00:06:00Z",
+     "id": 1649338,
+     "page": "/p/499",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-22T15:37:00Z",
+     "id": 1614526,
+     "page": "/p/10",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-24T07:37:00Z",
+     "id": 1459275,
+     "page": "/p/161",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-16T19:38:00Z",
+     "id": 1418184,
+     "page": "/p/367",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-06T02:05:00Z",
+     "id": 1359383,
+     "page": "/p/292",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-20T13:00:00Z",
+     "id": 1268723,
+     "page": "/p/108",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-11T06:51:00Z",
+     "id": 1218006,
+     "page": "/p/499",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-08-09T22:44:00Z",
+     "id": 1210673,
+     "page": "/p/878",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-07-30T07:04:00Z",
+     "id": 1152299,
+     "page": "/p/512",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/999/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-12-29T19:15:00Z",
+     "id": 1987958,
+     "page": "/p/83",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-27T09:16:00Z",
+     "id": 1974722,
+     "page": "/p/719",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-24T13:50:00Z",
+     "id": 1959326,
+     "page": "/p/547",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-21T11:37:00Z",
+     "id": 1942382,
+     "page": "/p/818",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-18T00:24:00Z",
+     "id": 1923379,
+     "page": "/p/253",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-15T01:52:00Z",
+     "id": 1907276,
+     "page": "/p/654",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-12-06T05:22:00Z",
+     "id": 1858761,
+     "page": "/p/933",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-24T05:08:00Z",
+     "id": 1792955,
+     "page": "/p/625",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-17T18:03:00Z",
+     "id": 1757546,
+     "page": "/p/120",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-14T04:13:00Z",
+     "id": 1737951,
+     "page": "/p/597",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-09T09:27:00Z",
+     "id": 1711749,
+     "page": "/p/263",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-11-03T07:02:00Z",
+     "id": 1678319,
+     "page": "/p/24",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-31T10:07:00Z",
+     "id": 1662586,
+     "page": "/p/372",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-22T04:00:00Z",
+     "id": 1611875,
+     "page": "/p/591",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-21T17:06:00Z",
+     "id": 1609385,
+     "page": "/p/11",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-19T13:36:00Z",
+     "id": 1597628,
+     "page": "/p/374",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-19T03:29:00Z",
+     "id": 1595316,
+     "page": "/p/324",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-16T23:33:00Z",
+     "id": 1583459,
+     "page": "/p/530",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-10-14T11:12:00Z",
+     "id": 1569681,
+     "page": "/p/170",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-27T17:35:00Z",
+     "id": 1477990,
+     "page": "/p/862",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/99999/purchases": {
+   "body": [
+    {
+     "createdAt": "2025-09-10T17:39:00Z",
+     "id": 1384855,
+     "page": "/p/427",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  }
+ },
+ "user-timeline": {
+  "/api/users/1/events?from=2025-03-03&to=2025-03-09": {
+   "body": [
+    {
+     "createdAt": "2025-03-03T08:24:00Z",
+     "id": 336167,
+     "page": "/p/556",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-03T19:59:00Z",
+     "id": 338811,
+     "page": "/p/984",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-03T20:29:00Z",
+     "id": 338926,
+     "page": "/p/325",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-03T21:15:00Z",
+     "id": 339101,
+     "page": "/p/738",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-04T04:26:00Z",
+     "id": 340739,
+     "page": "/p/729",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-04T10:14:00Z",
+     "id": 342063,
+     "page": "/p/140",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T00:01:00Z",
+     "id": 345212,
+     "page": "/p/908",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T03:09:00Z",
+     "id": 345925,
+     "page": "/p/499",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-05T07:26:00Z",
+     "id": 346905,
+     "page": "/p/806",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T15:52:00Z",
+     "id": 348831,
+     "page": "/p/934",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T21:12:00Z",
+     "id": 350048,
+     "page": "/p/10",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-06T01:31:00Z",
+     "id": 351032,
+     "page": "/p/320",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-06T06:59:00Z",
+     "id": 352280,
+     "page": "/p/970",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-06T10:27:00Z",
+     "id": 353074,
+     "page": "/p/165",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-06T22:29:00Z",
+     "id": 355821,
+     "page": "/p/770",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-07T12:27:00Z",
+     "id": 359008,
+     "page": "/p/449",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-07T16:38:00Z",
+     "id": 359963,
+     "page": "/p/586",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-08T01:02:00Z",
+     "id": 361880,
+     "page": "/p/650",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-08T02:49:00Z",
+     "id": 362287,
+     "page": "/p/501",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-03-08T14:22:00Z",
+     "id": 364924,
+     "page": "/p/213",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-08T17:18:00Z",
+     "id": 365597,
+     "page": "/p/644",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-09T08:40:00Z",
+     "id": 369103,
+     "page": "/p/116",
+     "type": "page_view"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/1/events?from=2025-09-15&to=2025-09-21": {
+   "body": [
+    {
+     "createdAt": "2025-09-15T02:09:00Z",
+     "id": 1408711,
+     "page": "/p/274",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-15T05:17:00Z",
+     "id": 1409426,
+     "page": "/p/223",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-15T13:24:00Z",
+     "id": 1411279,
+     "page": "/p/66",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-16T21:32:00Z",
+     "id": 1418617,
+     "page": "/p/452",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-17T03:47:00Z",
+     "id": 1420045,
+     "page": "/p/705",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-17T21:06:00Z",
+     "id": 1423996,
+     "page": "/p/832",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T02:16:00Z",
+     "id": 1425177,
+     "page": "/p/868",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T02:37:00Z",
+     "id": 1425256,
+     "page": "/p/766",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-09-18T02:43:00Z",
+     "id": 1425279,
+     "page": "/p/483",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T04:15:00Z",
+     "id": 1425628,
+     "page": "/p/514",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-18T21:18:00Z",
+     "id": 1429523,
+     "page": "/p/405",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T22:59:00Z",
+     "id": 1429905,
+     "page": "/p/862",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T00:34:00Z",
+     "id": 1430269,
+     "page": "/p/311",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T01:17:00Z",
+     "id": 1430430,
+     "page": "/p/300",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T03:26:00Z",
+     "id": 1430921,
+     "page": "/p/223",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T04:37:00Z",
+     "id": 1431194,
+     "page": "/p/861",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T11:57:00Z",
+     "id": 1432866,
+     "page": "/p/14",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T12:09:00Z",
+     "id": 1432912,
+     "page": "/p/200",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-09-19T15:24:00Z",
+     "id": 1433653,
+     "page": "/p/862",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-20T00:31:00Z",
+     "id": 1435735,
+     "page": "/p/800",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T06:59:00Z",
+     "id": 1437212,
+     "page": "/p/910",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T11:26:00Z",
+     "id": 1438227,
+     "page": "/p/934",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T15:38:00Z",
+     "id": 1439186,
+     "page": "/p/220",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T20:32:00Z",
+     "id": 1440306,
+     "page": "/p/262",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T03:03:00Z",
+     "id": 1441796,
+     "page": "/p/572",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T03:10:00Z",
+     "id": 1441822,
+     "page": "/p/770",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T13:52:00Z",
+     "id": 1444264,
+     "page": "/p/20",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T21:44:00Z",
+     "id": 1446059,
+     "page": "/p/362",
+     "type": "add_to_cart"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/5000/events?from=2025-03-03&to=2025-03-09": {
+   "body": [],
+   "status": 200
+  },
+  "/api/users/5000/events?from=2025-09-15&to=2025-09-21": {
+   "body": [],
+   "status": 200
+  },
+  "/api/users/64/events?from=2025-03-03&to=2025-03-09": {
+   "body": [
+    {
+     "createdAt": "2025-03-03T04:15:00Z",
+     "id": 335217,
+     "page": "/p/565",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-05T00:32:00Z",
+     "id": 345330,
+     "page": "/p/96",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T12:54:00Z",
+     "id": 348152,
+     "page": "/p/295",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T13:27:00Z",
+     "id": 348279,
+     "page": "/p/251",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-06T02:43:00Z",
+     "id": 351306,
+     "page": "/p/130",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-07T04:10:00Z",
+     "id": 357118,
+     "page": "/p/907",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-03-08T00:12:00Z",
+     "id": 361692,
+     "page": "/p/7",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-08T06:03:00Z",
+     "id": 363028,
+     "page": "/p/279",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-08T07:12:00Z",
+     "id": 363290,
+     "page": "/p/419",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-08T23:23:00Z",
+     "id": 366986,
+     "page": "/p/853",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-09T01:17:00Z",
+     "id": 367418,
+     "page": "/p/494",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-09T07:32:00Z",
+     "id": 368847,
+     "page": "/p/524",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-09T10:46:00Z",
+     "id": 369585,
+     "page": "/p/352",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-09T23:36:00Z",
+     "id": 372512,
+     "page": "/p/479",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/64/events?from=2025-09-15&to=2025-09-21": {
+   "body": [
+    {
+     "createdAt": "2025-09-15T05:53:00Z",
+     "id": 1409564,
+     "page": "/p/187",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-15T18:05:00Z",
+     "id": 1412349,
+     "page": "/p/29",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-16T00:09:00Z",
+     "id": 1413734,
+     "page": "/p/299",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-16T23:46:00Z",
+     "id": 1419127,
+     "page": "/p/604",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-17T00:26:00Z",
+     "id": 1419279,
+     "page": "/p/241",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-17T06:56:00Z",
+     "id": 1420763,
+     "page": "/p/641",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-17T13:11:00Z",
+     "id": 1422189,
+     "page": "/p/312",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-09-18T10:21:00Z",
+     "id": 1427024,
+     "page": "/p/454",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T18:35:00Z",
+     "id": 1428901,
+     "page": "/p/353",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T04:19:00Z",
+     "id": 1431123,
+     "page": "/p/497",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T10:16:00Z",
+     "id": 1432482,
+     "page": "/p/491",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T20:12:00Z",
+     "id": 1434750,
+     "page": "/p/617",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T03:14:00Z",
+     "id": 1436357,
+     "page": "/p/582",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T13:57:00Z",
+     "id": 1438804,
+     "page": "/p/794",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T09:53:00Z",
+     "id": 1443353,
+     "page": "/p/171",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T13:44:00Z",
+     "id": 1444232,
+     "page": "/p/816",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-21T17:33:00Z",
+     "id": 1445105,
+     "page": "/p/947",
+     "type": "page_view"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/999/events?from=2025-03-03&to=2025-03-09": {
+   "body": [
+    {
+     "createdAt": "2025-03-03T00:00:00Z",
+     "id": 334248,
+     "page": "/p/166",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-04T01:26:00Z",
+     "id": 340055,
+     "page": "/p/589",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-05T07:47:00Z",
+     "id": 346984,
+     "page": "/p/556",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-05T12:01:00Z",
+     "id": 347952,
+     "page": "/p/182",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-03-05T15:14:00Z",
+     "id": 348684,
+     "page": "/p/545",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-06T20:40:00Z",
+     "id": 355405,
+     "page": "/p/3",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-03-06T23:37:00Z",
+     "id": 356078,
+     "page": "/p/615",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-07T02:28:00Z",
+     "id": 356728,
+     "page": "/p/116",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-07T03:45:00Z",
+     "id": 357022,
+     "page": "/p/84",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-07T06:56:00Z",
+     "id": 357750,
+     "page": "/p/831",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-08T03:17:00Z",
+     "id": 362396,
+     "page": "/p/382",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-09T19:16:00Z",
+     "id": 371525,
+     "page": "/p/588",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-03-09T20:03:00Z",
+     "id": 371701,
+     "page": "/p/280",
+     "type": "page_view"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/999/events?from=2025-09-15&to=2025-09-21": {
+   "body": [
+    {
+     "createdAt": "2025-09-15T09:21:00Z",
+     "id": 1410357,
+     "page": "/p/69",
+     "type": "purchase"
+    },
+    {
+     "createdAt": "2025-09-15T12:47:00Z",
+     "id": 1411140,
+     "page": "/p/48",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-15T13:23:00Z",
+     "id": 1411275,
+     "page": "/p/370",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-16T12:01:00Z",
+     "id": 1416444,
+     "page": "/p/607",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-16T17:12:00Z",
+     "id": 1417626,
+     "page": "/p/71",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-09-16T23:44:00Z",
+     "id": 1419119,
+     "page": "/p/718",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-17T14:23:00Z",
+     "id": 1422465,
+     "page": "/p/871",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-09-17T17:15:00Z",
+     "id": 1423120,
+     "page": "/p/447",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-18T01:31:00Z",
+     "id": 1425006,
+     "page": "/p/742",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T08:38:00Z",
+     "id": 1426629,
+     "page": "/p/355",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-18T08:59:00Z",
+     "id": 1426711,
+     "page": "/p/878",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-18T10:41:00Z",
+     "id": 1427098,
+     "page": "/p/229",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-18T17:16:00Z",
+     "id": 1428602,
+     "page": "/p/334",
+     "type": "add_to_cart"
+    },
+    {
+     "createdAt": "2025-09-18T22:17:00Z",
+     "id": 1429748,
+     "page": "/p/813",
+     "type": "search"
+    },
+    {
+     "createdAt": "2025-09-19T05:35:00Z",
+     "id": 1431415,
+     "page": "/p/376",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T11:54:00Z",
+     "id": 1432855,
+     "page": "/p/112",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T13:31:00Z",
+     "id": 1433223,
+     "page": "/p/128",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-19T18:57:00Z",
+     "id": 1434467,
+     "page": "/p/149",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-20T12:04:00Z",
+     "id": 1438372,
+     "page": "/p/326",
+     "type": "page_view"
+    },
+    {
+     "createdAt": "2025-09-21T05:12:00Z",
+     "id": 1442286,
+     "page": "/p/272",
+     "type": "purchase"
+    }
+   ],
+   "status": 200
+  },
+  "/api/users/99999/events?from=2025-03-03&to=2025-03-09": {
+   "body": [],
+   "status": 200
+  },
+  "/api/users/99999/events?from=2025-09-15&to=2025-09-21": {
+   "body": [],
+   "status": 200
+  }
+ }
+}
