@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Lab: statements')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <h1>Lab panel</h1>
+  <p>
+    <a href="/lab">Requests</a> ·
+    <b>Most expensive statements</b> ·
+    <a href="/lab/indexes">Tables and indexes</a>
+  </p>
+  <div class="card">
+    From <code>pg_stat_statements</code>, the shop's statements since the last reset, by pages touched
+    (<code>shared_blks_hit + shared_blks_read</code>). Reset, click through the shop, then look here.
+    <form method="post" action="/lab/statements/reset" style="margin-top: 8px"><button class="secondary">Reset</button></form>
+  </div>
+  <table>
+    <tr><th class="num">Calls</th><th class="num">Pages</th><th class="num">Pages per call</th>
+      <th class="num">Mean ms</th><th class="num">Rows</th><th>Statement</th></tr>
+    <tr th:each="r : ${rows}">
+      <td class="num" th:text="${r['calls']}"></td>
+      <td class="num" th:text="${r['pages']}"></td>
+      <td class="num" th:text="${r['pages_per_call']}"></td>
+      <td class="num" th:text="${r['mean_ms']}"></td>
+      <td class="num" th:text="${r['rows']}"></td>
+      <td><div class="sql" th:text="${r['query']}"></div></td>
+    </tr>
+    <tr th:if="${rows.isEmpty()}"><td colspan="6" class="quiet">Nothing recorded since the last reset.</td></tr>
+  </table>
+</main>
+</body>
+</html>

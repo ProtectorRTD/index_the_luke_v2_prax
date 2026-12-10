@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Lab: request ' + ${trace.id})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <p><a href="/lab">← All requests</a></p>
+  <h1 th:text="${trace.method} + ' ' + ${trace.uri}">GET /</h1>
+  <p class="quiet">
+    <span th:text="${trace.queryCount}"></span> statements ·
+    <span th:text="${trace.dbTimeMs}"></span> ms in the database ·
+    <span th:text="${trace.durationMs}"></span> ms in total
+  </p>
+  <table>
+    <tr><th>#</th><th>Statement</th><th>Parameters</th><th class="num">ms</th><th></th></tr>
+    <tr th:each="q : ${trace.queries}">
+      <td th:text="${q.index + 1}"></td>
+      <td><div class="sql" th:text="${q.sql}"></div></td>
+      <td><code th:text="${T(dev.indexpractice.lab.LabService).printable(q.params)}"></code></td>
+      <td class="num" th:text="${q.elapsedMs}" th:classappend="${q.success} ? '' : 'bad'"></td>
+      <td><a th:href="@{/lab/requests/{id}/queries/{i}/plan(id=${trace.id},i=${q.index})}">Plan</a></td>
+    </tr>
+  </table>
+</main>
+</body>
+</html>

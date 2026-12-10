@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Lab: indexes')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <h1>Lab panel</h1>
+  <p>
+    <a href="/lab">Requests</a> ·
+    <a href="/lab/statements">Most expensive statements</a> ·
+    <b>Tables and indexes</b>
+  </p>
+  <h2>Tables</h2>
+  <table>
+    <tr><th>Table</th><th class="num">Rows</th><th class="num">Pages</th><th class="num">Size with indexes</th></tr>
+    <tr th:each="t : ${tables}">
+      <td th:text="${t['table_name']}"></td>
+      <td class="num" th:text="${t['rows']}"></td>
+      <td class="num" th:text="${t['pages']}"></td>
+      <td class="num" th:text="${t['total_size']}"></td>
+    </tr>
+  </table>
+  <h2>Indexes</h2>
+  <p class="quiet">Scans count since the database started. An index nobody scans only slows writes down.</p>
+  <table>
+    <tr><th>Index</th><th>Table</th><th class="num">Pages</th><th class="num">Scans</th><th>Definition</th><th></th></tr>
+    <tr th:each="i : ${indexes}">
+      <td th:text="${i['index_name']}"></td>
+      <td th:text="${i['table_name']}"></td>
+      <td class="num" th:text="${i['pages']}"></td>
+      <td class="num" th:text="${i['scans']}"></td>
+      <td><code th:text="${i['definition']}"></code></td>
+      <td class="quiet" th:text="${i['original']} ? 'from seed' : 'migration'"></td>
+    </tr>
+  </table>
+</main>
+</body>
+</html>

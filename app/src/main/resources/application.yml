@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: luke-shop
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/lab}
+    username: ${DB_USER:lab}
+    password: ${DB_PASSWORD:lab}
+    hikari:
+      # A small pool keeps measurements stable: every connection warms up quickly.
+      maximum-pool-size: 4
+      minimum-idle: 4
+  flyway:
+    # The tables come from `lab seed`, not from migrations, so Flyway starts from a baseline.
+    baseline-on-migrate: true
+    baseline-version: 0
+    # db/migration: the shop's own migrations, one block per release (V<release>_0xx).
+    # db/solution: your migrations (V<release>_1xx). Indexes go here.
+    locations: classpath:db/migration,classpath:db/solution
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8080
+  error:
+    include-message: always
+
+logging:
+  level:
+    org.flywaydb: warn

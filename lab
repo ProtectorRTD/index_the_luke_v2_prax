@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Lab wrapper for macOS, Linux and Git Bash. On Windows (cmd, PowerShell) use lab.cmd.
+set -e
+cd "$(dirname "$0")"
+tools() { docker compose --profile tools run --rm lab "$@"; }
+restart_shop() {
+  docker compose up -d --build --force-recreate app
+  tools wait
+}
+case "$1" in
+  up)
+    docker compose up -d --wait db
+    docker compose --profile tools build -q lab
+    tools reset
+    restart_shop
+    echo "Shop: http://localhost:${LAB_APP_PORT:-8080}   Lab panel: http://localhost:${LAB_APP_PORT:-8080}/lab"
+    ;;
+  seed)
+    docker compose up -d --wait db
+    docker compose --profile tools build -q lab
+    tools "$@"
+    restart_shop
+    ;;
+  check)
+    tools reset
+    restart_shop
+    tools "$@"
+    ;;
+  down)
+    docker compose down
+    ;;
+  logs)
+    docker compose logs -f app
+    ;;
+  *)
+    tools "$@"
+    ;;
+esac

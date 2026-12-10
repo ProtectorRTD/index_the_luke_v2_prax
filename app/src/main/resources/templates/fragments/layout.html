@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="head(title)">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="${title} + ' · Luke Shop'">Luke Shop</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/htmx.min.js" defer></script>
+</head>
+<body>
+<header th:fragment="nav">
+  <a class="brand" href="/">Luke Shop</a>
+  <a href="/customers/17">Customer page</a>
+  <!-- release links are added here as releases ship -->
+  <a class="lab" href="/lab">Lab panel</a>
+</header>
+</body>
+</html>

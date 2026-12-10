@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Customer ' + ${page.customer.id})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main th:with="c=${page.customer}">
+  <h1 th:text="${c.firstName} + ' ' + ${c.lastName}">Jana Novak</h1>
+  <div class="grid">
+    <div class="card"><div class="quiet">Email</div><div th:text="${c.email}"></div></div>
+    <div class="card"><div class="quiet">Phone</div><div th:text="${c.phone}"></div></div>
+    <div class="card"><div class="quiet">Country</div><div th:text="${c.country}"></div></div>
+    <div class="card"><div class="quiet">Customer since</div>
+      <div th:text="${#temporals.format(c.createdAt, 'yyyy-MM-dd')}"></div></div>
+    <div class="card"><div class="quiet">Delivered orders</div>
+      <div th:text="${page.spending.deliveredOrders}"></div></div>
+    <div class="card"><div class="quiet">Spent</div>
+      <div th:text="${#numbers.formatDecimal(page.spending.spent, 1, 'COMMA', 2, 'POINT')} + ' €'"></div></div>
+  </div>
+  <h2>Newest orders</h2>
+  <table>
+    <tr><th>Order</th><th>Status</th><th>Created</th><th class="num">Total, €</th></tr>
+    <tr th:each="o : ${page.recentOrders}">
+      <td th:text="'#' + ${o.id}"></td>
+      <td><span class="tag" th:text="${o.status}"></span></td>
+      <td th:text="${#temporals.format(o.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+      <td class="num" th:text="${#numbers.formatDecimal(o.total, 1, 'COMMA', 2, 'POINT')}"></td>
+    </tr>
+    <tr th:if="${page.recentOrders.isEmpty()}"><td colspan="4" class="quiet">No orders yet.</td></tr>
+  </table>
+</main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Lab: plan')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <p><a th:href="@{/lab/requests/{id}(id=${trace.id})}">← Back to the request</a></p>
+  <h1>Plan of statement <span th:text="${query.index + 1}"></span></h1>
+  <div class="card">
+    <div class="sql" th:text="${query.sql}"></div>
+    <p class="quiet">Parameters: <code th:text="${params}"></code></p>
+  </div>
+  <p class="quiet">
+    <code>EXPLAIN (ANALYZE, BUFFERS)</code> with the same parameters, inside a transaction that is rolled back.
+    Reload the page to run it again: the second run usually reads fewer pages from disk.
+  </p>
+  <pre th:text="${plan}"></pre>
+</main>
+</body>
+</html>

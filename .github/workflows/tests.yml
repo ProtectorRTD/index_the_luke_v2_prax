@@ -1,0 +1,55 @@
+name: tests
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      NO_COLOR: "1"
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Start the database
+        run: |
+          docker compose up -d --wait db
+          docker compose --profile tools build -q lab
+
+      - name: Seed scale s
+        run: docker compose --profile tools run --rm -T lab seed --scale s
+
+      - name: Start the shop
+        run: |
+          docker compose up -d --build app
+          docker compose --profile tools run --rm -T lab wait
+
+      # main must stay untouched (every release "not started"); reference must pass everything;
+      # solution branches are just checked.
+      - name: Check all releases
+        run: |
+          EXPECT=""
+          if [ "$GITHUB_REF_NAME" = "main" ]; then EXPECT="--expect not-started"; fi
+          if [ "$GITHUB_REF_NAME" = "reference" ]; then EXPECT="--expect pass"; fi
+          docker compose --profile tools run --rm -T lab check --all --junit .lab/junit/report.xml $EXPECT
+
+      - name: Upload the JUnit report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: junit-report
+          path: .lab/junit/*.xml
+          retention-days: 14
+
+      - name: Shop log
+        if: failure()
+        run: docker compose logs app | tail -200
+
+      - name: Stop
+        if: always()
+        run: docker compose down -v

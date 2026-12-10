@@ -1,0 +1,1547 @@
+{
+ "customer-page": {
+  "/api/customers/11967": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-08-11T02:38:46Z",
+     "email": "Lucia.Molnar0011967@example.sk",
+     "firstName": "lucia",
+     "id": 11967,
+     "lastName": "molnar",
+     "phone": "421644134244"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-11-30T11:37:30Z",
+      "id": 965877,
+      "status": "delivered",
+      "total": 1176.1
+     },
+     {
+      "createdAt": "2025-11-22T17:58:25Z",
+      "id": 957652,
+      "status": "delivered",
+      "total": 1802.85
+     },
+     {
+      "createdAt": "2025-11-08T03:11:53Z",
+      "id": 942133,
+      "status": "delivered",
+      "total": 1523.88
+     },
+     {
+      "createdAt": "2025-06-26T09:03:39Z",
+      "id": 804728,
+      "status": "delivered",
+      "total": 418.49
+     },
+     {
+      "createdAt": "2025-04-27T12:13:19Z",
+      "id": 746832,
+      "status": "delivered",
+      "total": 715.58
+     },
+     {
+      "createdAt": "2024-12-22T22:10:04Z",
+      "id": 632797,
+      "status": "delivered",
+      "total": 630.09
+     },
+     {
+      "createdAt": "2024-12-08T21:41:09Z",
+      "id": 620488,
+      "status": "delivered",
+      "total": 4281.53
+     },
+     {
+      "createdAt": "2022-08-07T22:48:39Z",
+      "id": 102235,
+      "status": "delivered",
+      "total": 521.82
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 8,
+     "spent": 11070.34
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/15956": {
+   "body": {
+    "customer": {
+     "country": "HU",
+     "createdAt": "2022-09-30T00:18:06Z",
+     "email": "Veronika.Urbanova0015956@example.cz",
+     "firstName": "veronika",
+     "id": 15956,
+     "lastName": "urbanova",
+     "phone": "421423119541"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-04-21T08:19:01Z",
+      "id": 740934,
+      "status": "delivered",
+      "total": 1319.42
+     },
+     {
+      "createdAt": "2024-03-09T19:24:25Z",
+      "id": 406530,
+      "status": "delivered",
+      "total": 962.27
+     },
+     {
+      "createdAt": "2023-12-27T01:34:05Z",
+      "id": 356617,
+      "status": "delivered",
+      "total": 376.05
+     },
+     {
+      "createdAt": "2023-06-16T08:37:22Z",
+      "id": 241283,
+      "status": "delivered",
+      "total": 947.65
+     },
+     {
+      "createdAt": "2023-03-25T14:34:07Z",
+      "id": 198569,
+      "status": "delivered",
+      "total": 205.6
+     },
+     {
+      "createdAt": "2022-07-11T21:43:00Z",
+      "id": 93114,
+      "status": "delivered",
+      "total": 2440.63
+     },
+     {
+      "createdAt": "2022-05-11T11:01:15Z",
+      "id": 73741,
+      "status": "delivered",
+      "total": 229.16
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 7,
+     "spent": 6480.78
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/17": {
+   "body": {
+    "customer": {
+     "country": "BG",
+     "createdAt": "2021-01-06T23:01:36Z",
+     "email": "Martin.Oravec0000017@example.sk",
+     "firstName": "martin",
+     "id": 17,
+     "lastName": "oravec",
+     "phone": "421375889254"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-12-31T14:55:21Z",
+      "id": 999543,
+      "status": "delivered",
+      "total": 627.97
+     },
+     {
+      "createdAt": "2025-12-31T07:20:06Z",
+      "id": 999195,
+      "status": "delivered",
+      "total": 1654.88
+     },
+     {
+      "createdAt": "2025-12-31T03:46:31Z",
+      "id": 999045,
+      "status": "delivered",
+      "total": 89.17
+     },
+     {
+      "createdAt": "2025-12-27T07:30:20Z",
+      "id": 994854,
+      "status": "delivered",
+      "total": 82.26
+     },
+     {
+      "createdAt": "2025-12-25T17:59:03Z",
+      "id": 993146,
+      "status": "returned",
+      "total": 47.21
+     },
+     {
+      "createdAt": "2025-12-25T14:07:56Z",
+      "id": 992987,
+      "status": "cancelled",
+      "total": 1651.62
+     },
+     {
+      "createdAt": "2025-12-21T00:11:09Z",
+      "id": 987966,
+      "status": "delivered",
+      "total": 389.28
+     },
+     {
+      "createdAt": "2025-12-20T03:45:34Z",
+      "id": 987049,
+      "status": "delivered",
+      "total": 826.72
+     },
+     {
+      "createdAt": "2025-12-19T16:03:41Z",
+      "id": 986507,
+      "status": "delivered",
+      "total": 1215.56
+     },
+     {
+      "createdAt": "2025-12-19T04:58:10Z",
+      "id": 986005,
+      "status": "shipped",
+      "total": 990.49
+     },
+     {
+      "createdAt": "2025-12-18T11:16:51Z",
+      "id": 985203,
+      "status": "delivered",
+      "total": 301.54
+     },
+     {
+      "createdAt": "2025-12-17T04:14:27Z",
+      "id": 983808,
+      "status": "delivered",
+      "total": 288.04
+     },
+     {
+      "createdAt": "2025-12-11T14:31:08Z",
+      "id": 977808,
+      "status": "delivered",
+      "total": 754.51
+     },
+     {
+      "createdAt": "2025-12-08T14:11:20Z",
+      "id": 974506,
+      "status": "delivered",
+      "total": 1057.82
+     },
+     {
+      "createdAt": "2025-12-07T02:14:19Z",
+      "id": 972914,
+      "status": "delivered",
+      "total": 163.66
+     },
+     {
+      "createdAt": "2025-12-06T23:24:12Z",
+      "id": 972782,
+      "status": "delivered",
+      "total": 1679.52
+     },
+     {
+      "createdAt": "2025-12-04T15:40:04Z",
+      "id": 970348,
+      "status": "delivered",
+      "total": 498.4
+     },
+     {
+      "createdAt": "2025-12-04T10:09:16Z",
+      "id": 970114,
+      "status": "delivered",
+      "total": 870.68
+     },
+     {
+      "createdAt": "2025-11-30T18:11:26Z",
+      "id": 966182,
+      "status": "delivered",
+      "total": 334.57
+     },
+     {
+      "createdAt": "2025-11-27T10:57:34Z",
+      "id": 962628,
+      "status": "delivered",
+      "total": 931.31
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 441,
+     "spent": 446742.47
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/19945": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-10-16T23:06:03Z",
+     "email": "Peter.Balazova0019945@post.example",
+     "firstName": "peter",
+     "id": 19945,
+     "lastName": "balazova",
+     "phone": "421562404817"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-09-24T23:08:18Z",
+      "id": 895534,
+      "status": "delivered",
+      "total": 43.78
+     },
+     {
+      "createdAt": "2025-05-28T00:25:14Z",
+      "id": 775951,
+      "status": "delivered",
+      "total": 2538.71
+     },
+     {
+      "createdAt": "2024-12-20T02:06:20Z",
+      "id": 630243,
+      "status": "delivered",
+      "total": 2353.45
+     },
+     {
+      "createdAt": "2024-10-16T15:43:55Z",
+      "id": 575411,
+      "status": "delivered",
+      "total": 321.99
+     },
+     {
+      "createdAt": "2024-08-01T06:01:19Z",
+      "id": 513806,
+      "status": "shipped",
+      "total": 782.66
+     },
+     {
+      "createdAt": "2023-12-09T14:36:08Z",
+      "id": 345249,
+      "status": "delivered",
+      "total": 1019.82
+     },
+     {
+      "createdAt": "2023-09-27T02:30:41Z",
+      "id": 299613,
+      "status": "delivered",
+      "total": 1913.9
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 6,
+     "spent": 8191.65
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/23934": {
+   "body": {
+    "customer": {
+     "country": "RO",
+     "createdAt": "2020-04-19T20:37:34Z",
+     "email": "Jana.Kollar0023934@example.cz",
+     "firstName": "jana",
+     "id": 23934,
+     "lastName": "kollar",
+     "phone": "421138452916"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-09-20T21:18:09Z",
+      "id": 891490,
+      "status": "delivered",
+      "total": 2002.85
+     },
+     {
+      "createdAt": "2025-08-04T19:38:03Z",
+      "id": 843788,
+      "status": "delivered",
+      "total": 3.31
+     },
+     {
+      "createdAt": "2025-06-06T22:29:13Z",
+      "id": 785585,
+      "status": "delivered",
+      "total": 326.94
+     },
+     {
+      "createdAt": "2025-03-28T10:54:01Z",
+      "id": 718821,
+      "status": "delivered",
+      "total": 2104.22
+     },
+     {
+      "createdAt": "2024-11-04T10:10:14Z",
+      "id": 591101,
+      "status": "delivered",
+      "total": 2005.7
+     },
+     {
+      "createdAt": "2024-06-15T22:28:02Z",
+      "id": 477697,
+      "status": "delivered",
+      "total": 968.4
+     },
+     {
+      "createdAt": "2024-02-24T20:49:07Z",
+      "id": 396903,
+      "status": "delivered",
+      "total": 2103.22
+     },
+     {
+      "createdAt": "2024-02-02T20:17:28Z",
+      "id": 382007,
+      "status": "delivered",
+      "total": 432.93
+     },
+     {
+      "createdAt": "2023-04-22T05:14:58Z",
+      "id": 212315,
+      "status": "cancelled",
+      "total": 945.37
+     },
+     {
+      "createdAt": "2022-10-15T06:34:45Z",
+      "id": 127641,
+      "status": "delivered",
+      "total": 416.82
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 9,
+     "spent": 10364.39
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/27923": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2021-06-12T01:19:14Z",
+     "email": "Barbora.Slobodova0027923@mail.example",
+     "firstName": "barbora",
+     "id": 27923,
+     "lastName": "slobodova",
+     "phone": "421015603710"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-26T22:48:51Z",
+      "id": 929141,
+      "status": "delivered",
+      "total": 396.35
+     },
+     {
+      "createdAt": "2024-11-15T16:36:48Z",
+      "id": 600662,
+      "status": "delivered",
+      "total": 1855.21
+     },
+     {
+      "createdAt": "2024-01-01T18:51:50Z",
+      "id": 360465,
+      "status": "delivered",
+      "total": 748.13
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 3,
+     "spent": 2999.69
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/31912": {
+   "body": {
+    "customer": {
+     "country": "FR",
+     "createdAt": "2020-01-10T21:07:38Z",
+     "email": "Eva.Hudakova0031912@mail.example",
+     "firstName": "eva",
+     "id": 31912,
+     "lastName": "hudakova",
+     "phone": "421544295436"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-14T10:59:29Z",
+      "id": 915966,
+      "status": "delivered",
+      "total": 1091.75
+     },
+     {
+      "createdAt": "2025-09-25T00:58:12Z",
+      "id": 895608,
+      "status": "delivered",
+      "total": 2399.68
+     },
+     {
+      "createdAt": "2024-12-08T19:30:18Z",
+      "id": 620413,
+      "status": "delivered",
+      "total": 984.15
+     },
+     {
+      "createdAt": "2024-10-13T13:47:12Z",
+      "id": 572814,
+      "status": "delivered",
+      "total": 1234.99
+     },
+     {
+      "createdAt": "2024-02-10T10:44:09Z",
+      "id": 387068,
+      "status": "delivered",
+      "total": 579.77
+     },
+     {
+      "createdAt": "2023-01-02T19:37:46Z",
+      "id": 161032,
+      "status": "returned",
+      "total": 2785.8
+     },
+     {
+      "createdAt": "2022-08-20T01:13:50Z",
+      "id": 106606,
+      "status": "delivered",
+      "total": 746.75
+     },
+     {
+      "createdAt": "2022-01-23T04:49:09Z",
+      "id": 45024,
+      "status": "delivered",
+      "total": 734.33
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 7,
+     "spent": 7771.42
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/333": {
+   "body": {
+    "customer": {
+     "country": "FI",
+     "createdAt": "2023-11-15T19:01:34Z",
+     "email": "Jakub.Kral0000333@example.cz",
+     "firstName": "jakub",
+     "id": 333,
+     "lastName": "kral",
+     "phone": "421610266155"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-12-31T16:02:17Z",
+      "id": 999589,
+      "status": "delivered",
+      "total": 207.7
+     },
+     {
+      "createdAt": "2025-12-31T11:31:43Z",
+      "id": 999389,
+      "status": "returned",
+      "total": 2167.76
+     },
+     {
+      "createdAt": "2025-12-30T00:31:14Z",
+      "id": 997812,
+      "status": "returned",
+      "total": 434.31
+     },
+     {
+      "createdAt": "2025-12-29T14:26:59Z",
+      "id": 997355,
+      "status": "delivered",
+      "total": 2225.54
+     },
+     {
+      "createdAt": "2025-12-26T08:54:41Z",
+      "id": 993823,
+      "status": "delivered",
+      "total": 1221.73
+     },
+     {
+      "createdAt": "2025-12-23T10:48:18Z",
+      "id": 990658,
+      "status": "delivered",
+      "total": 1586.29
+     },
+     {
+      "createdAt": "2025-12-23T07:44:34Z",
+      "id": 990531,
+      "status": "delivered",
+      "total": 1087.03
+     },
+     {
+      "createdAt": "2025-12-22T22:57:05Z",
+      "id": 990122,
+      "status": "delivered",
+      "total": 1124.74
+     },
+     {
+      "createdAt": "2025-12-18T08:33:25Z",
+      "id": 985083,
+      "status": "delivered",
+      "total": 427.51
+     },
+     {
+      "createdAt": "2025-12-17T19:27:28Z",
+      "id": 984480,
+      "status": "delivered",
+      "total": 1886.79
+     },
+     {
+      "createdAt": "2025-12-14T11:59:10Z",
+      "id": 980895,
+      "status": "delivered",
+      "total": 44.27
+     },
+     {
+      "createdAt": "2025-12-11T13:34:59Z",
+      "id": 977776,
+      "status": "delivered",
+      "total": 3434.8
+     },
+     {
+      "createdAt": "2025-12-05T03:16:16Z",
+      "id": 970864,
+      "status": "delivered",
+      "total": 551.03
+     },
+     {
+      "createdAt": "2025-12-01T19:34:07Z",
+      "id": 967306,
+      "status": "delivered",
+      "total": 182.19
+     },
+     {
+      "createdAt": "2025-11-29T05:26:53Z",
+      "id": 964530,
+      "status": "delivered",
+      "total": 116.68
+     },
+     {
+      "createdAt": "2025-11-28T23:31:06Z",
+      "id": 964282,
+      "status": "delivered",
+      "total": 51.02
+     },
+     {
+      "createdAt": "2025-11-28T22:48:47Z",
+      "id": 964241,
+      "status": "delivered",
+      "total": 568.53
+     },
+     {
+      "createdAt": "2025-11-28T07:36:45Z",
+      "id": 963558,
+      "status": "delivered",
+      "total": 931.67
+     },
+     {
+      "createdAt": "2025-11-25T00:45:39Z",
+      "id": 960057,
+      "status": "delivered",
+      "total": 533.38
+     },
+     {
+      "createdAt": "2025-11-22T06:58:06Z",
+      "id": 957183,
+      "status": "delivered",
+      "total": 4.84
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 463,
+     "spent": 418056.66
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/35901": {
+   "body": {
+    "customer": {
+     "country": "IE",
+     "createdAt": "2020-12-07T23:48:47Z",
+     "email": "David.Horvath0035901@post.example",
+     "firstName": "david",
+     "id": 35901,
+     "lastName": "horvath",
+     "phone": "421147143096"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-01-29T07:33:21Z",
+      "id": 665721,
+      "status": "delivered",
+      "total": 218.29
+     },
+     {
+      "createdAt": "2024-09-29T21:59:03Z",
+      "id": 561632,
+      "status": "delivered",
+      "total": 1270.81
+     },
+     {
+      "createdAt": "2024-07-18T06:01:19Z",
+      "id": 502691,
+      "status": "delivered",
+      "total": 800.3
+     },
+     {
+      "createdAt": "2023-01-03T13:39:19Z",
+      "id": 161363,
+      "status": "delivered",
+      "total": 2519.98
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 4,
+     "spent": 4809.38
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/3989": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2020-06-06T17:41:49Z",
+     "email": "Samuel.Krajci0003989@mail.example",
+     "firstName": "samuel",
+     "id": 3989,
+     "lastName": "krajci",
+     "phone": "421089924723"
+    },
+    "recentOrders": [],
+    "spending": {
+     "deliveredOrders": 0,
+     "spent": 0
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/39890": {
+   "body": {
+    "customer": {
+     "country": "SE",
+     "createdAt": "2023-11-11T08:46:27Z",
+     "email": "Kristina.Polakova0039890@post.example",
+     "firstName": "kristina",
+     "id": 39890,
+     "lastName": "polakova",
+     "phone": "421784887337"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-11-30T10:43:35Z",
+      "id": 965840,
+      "status": "cancelled",
+      "total": 857.64
+     },
+     {
+      "createdAt": "2025-06-18T23:33:05Z",
+      "id": 797412,
+      "status": "delivered",
+      "total": 1338.42
+     },
+     {
+      "createdAt": "2024-11-08T00:35:50Z",
+      "id": 594221,
+      "status": "delivered",
+      "total": 842.0
+     },
+     {
+      "createdAt": "2024-10-13T22:41:38Z",
+      "id": 573133,
+      "status": "delivered",
+      "total": 981.94
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 3,
+     "spent": 3162.36
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/43879": {
+   "body": {
+    "customer": {
+     "country": "ES",
+     "createdAt": "2024-05-22T12:46:30Z",
+     "email": "Veronika.Krajci0043879@example.sk",
+     "firstName": "veronika",
+     "id": 43879,
+     "lastName": "krajci",
+     "phone": "421413436114"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-07-07T08:45:17Z",
+      "id": 815388,
+      "status": "delivered",
+      "total": 667.18
+     },
+     {
+      "createdAt": "2025-06-29T07:31:42Z",
+      "id": 807493,
+      "status": "delivered",
+      "total": 263.49
+     },
+     {
+      "createdAt": "2024-04-02T23:02:20Z",
+      "id": 423505,
+      "status": "shipped",
+      "total": 973.62
+     },
+     {
+      "createdAt": "2023-04-18T10:19:45Z",
+      "id": 210413,
+      "status": "delivered",
+      "total": 854.05
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 3,
+     "spent": 1784.72
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/47868": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-08-02T18:40:54Z",
+     "email": "Filip.Hudakova0047868@post.example",
+     "firstName": "filip",
+     "id": 47868,
+     "lastName": "hudakova",
+     "phone": "421362903455"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-07-25T18:05:20Z",
+      "id": 833596,
+      "status": "delivered",
+      "total": 627.24
+     },
+     {
+      "createdAt": "2025-06-24T08:44:02Z",
+      "id": 802743,
+      "status": "delivered",
+      "total": 284.4
+     },
+     {
+      "createdAt": "2025-03-19T21:27:46Z",
+      "id": 711017,
+      "status": "delivered",
+      "total": 249.69
+     },
+     {
+      "createdAt": "2025-02-07T16:07:54Z",
+      "id": 674171,
+      "status": "delivered",
+      "total": 800.72
+     },
+     {
+      "createdAt": "2023-08-23T02:58:46Z",
+      "id": 278991,
+      "status": "delivered",
+      "total": 444.21
+     },
+     {
+      "createdAt": "2023-05-14T14:38:23Z",
+      "id": 224012,
+      "status": "delivered",
+      "total": 984.58
+     },
+     {
+      "createdAt": "2022-08-07T06:28:22Z",
+      "id": 101998,
+      "status": "delivered",
+      "total": 360.38
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 7,
+     "spent": 3751.22
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/51857": {
+   "body": {
+    "customer": {
+     "country": "BE",
+     "createdAt": "2023-06-29T00:23:39Z",
+     "email": "Tomas.Novak0051857@example.sk",
+     "firstName": "tomas",
+     "id": 51857,
+     "lastName": "novak",
+     "phone": "421252101679"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-12-26T16:12:00Z",
+      "id": 994153,
+      "status": "delivered",
+      "total": 543.07
+     },
+     {
+      "createdAt": "2025-12-23T06:13:38Z",
+      "id": 990461,
+      "status": "delivered",
+      "total": 859.66
+     },
+     {
+      "createdAt": "2025-11-01T12:54:00Z",
+      "id": 935206,
+      "status": "returned",
+      "total": 617.95
+     },
+     {
+      "createdAt": "2025-10-16T15:07:29Z",
+      "id": 918222,
+      "status": "delivered",
+      "total": 564.27
+     },
+     {
+      "createdAt": "2025-02-11T06:05:27Z",
+      "id": 677453,
+      "status": "shipped",
+      "total": 280.05
+     },
+     {
+      "createdAt": "2025-01-24T08:47:44Z",
+      "id": 661265,
+      "status": "delivered",
+      "total": 3166.65
+     },
+     {
+      "createdAt": "2024-09-27T21:40:49Z",
+      "id": 560000,
+      "status": "delivered",
+      "total": 573.13
+     },
+     {
+      "createdAt": "2024-03-26T06:27:39Z",
+      "id": 418113,
+      "status": "shipped",
+      "total": 3010.54
+     },
+     {
+      "createdAt": "2022-05-09T01:10:12Z",
+      "id": 73109,
+      "status": "delivered",
+      "total": 1792.31
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 6,
+     "spent": 7499.09
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/55846": {
+   "body": {
+    "customer": {
+     "country": "NL",
+     "createdAt": "2023-08-17T22:05:18Z",
+     "email": "Jana.Balaz0055846@post.example",
+     "firstName": "jana",
+     "id": 55846,
+     "lastName": "balaz",
+     "phone": "421209005197"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-27T12:25:24Z",
+      "id": 929747,
+      "status": "delivered",
+      "total": 31.71
+     },
+     {
+      "createdAt": "2025-08-06T07:27:48Z",
+      "id": 845249,
+      "status": "delivered",
+      "total": 88.14
+     },
+     {
+      "createdAt": "2024-02-20T02:07:32Z",
+      "id": 393653,
+      "status": "delivered",
+      "total": 51.89
+     },
+     {
+      "createdAt": "2024-01-02T07:39:26Z",
+      "id": 360815,
+      "status": "delivered",
+      "total": 90.17
+     },
+     {
+      "createdAt": "2024-01-02T01:42:40Z",
+      "id": 360640,
+      "status": "delivered",
+      "total": 488.82
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 5,
+     "spent": 750.73
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/59835": {
+   "body": {
+    "customer": {
+     "country": "IE",
+     "createdAt": "2020-10-05T07:53:48Z",
+     "email": "Monika.Lukac0059835@mail.example",
+     "firstName": "monika",
+     "id": 59835,
+     "lastName": "lukac",
+     "phone": "421734923435"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-03T02:13:02Z",
+      "id": 904114,
+      "status": "shipped",
+      "total": 2233.8
+     },
+     {
+      "createdAt": "2024-09-15T19:21:11Z",
+      "id": 550172,
+      "status": "delivered",
+      "total": 108.6
+     },
+     {
+      "createdAt": "2023-12-16T23:36:06Z",
+      "id": 350014,
+      "status": "delivered",
+      "total": 157.67
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 2,
+     "spent": 266.27
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/63824": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-10-06T14:30:14Z",
+     "email": "Lukas.Nagy0063824@example.cz",
+     "firstName": "lukas",
+     "id": 63824,
+     "lastName": "nagy",
+     "phone": "421790148937"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-26T05:05:42Z",
+      "id": 928385,
+      "status": "delivered",
+      "total": 31.62
+     },
+     {
+      "createdAt": "2025-09-30T04:11:45Z",
+      "id": 900983,
+      "status": "delivered",
+      "total": 253.16
+     },
+     {
+      "createdAt": "2025-04-03T09:48:48Z",
+      "id": 724401,
+      "status": "delivered",
+      "total": 627.01
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 3,
+     "spent": 911.79
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/64": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-06-05T12:51:23Z",
+     "email": "Zuzana.Polakova0000064@post.example",
+     "firstName": "zuzana",
+     "id": 64,
+     "lastName": "polakova",
+     "phone": "421916223281"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-12-25T04:46:41Z",
+      "id": 992550,
+      "status": "delivered",
+      "total": 657.41
+     },
+     {
+      "createdAt": "2025-12-17T21:30:49Z",
+      "id": 984560,
+      "status": "delivered",
+      "total": 385.95
+     },
+     {
+      "createdAt": "2025-12-15T10:38:22Z",
+      "id": 981921,
+      "status": "delivered",
+      "total": 128.23
+     },
+     {
+      "createdAt": "2025-12-12T13:30:10Z",
+      "id": 978904,
+      "status": "delivered",
+      "total": 272.64
+     },
+     {
+      "createdAt": "2025-12-09T15:25:07Z",
+      "id": 975668,
+      "status": "delivered",
+      "total": 163.64
+     },
+     {
+      "createdAt": "2025-12-08T04:20:15Z",
+      "id": 974057,
+      "status": "delivered",
+      "total": 3018.65
+     },
+     {
+      "createdAt": "2025-12-08T03:30:40Z",
+      "id": 974022,
+      "status": "delivered",
+      "total": 176.15
+     },
+     {
+      "createdAt": "2025-12-07T17:04:38Z",
+      "id": 973574,
+      "status": "delivered",
+      "total": 952.54
+     },
+     {
+      "createdAt": "2025-12-07T08:50:12Z",
+      "id": 973222,
+      "status": "shipped",
+      "total": 400.71
+     },
+     {
+      "createdAt": "2025-12-06T16:56:43Z",
+      "id": 972521,
+      "status": "delivered",
+      "total": 472.11
+     },
+     {
+      "createdAt": "2025-12-06T13:35:19Z",
+      "id": 972384,
+      "status": "delivered",
+      "total": 72.1
+     },
+     {
+      "createdAt": "2025-12-01T19:25:49Z",
+      "id": 967299,
+      "status": "delivered",
+      "total": 376.78
+     },
+     {
+      "createdAt": "2025-11-28T08:16:56Z",
+      "id": 963592,
+      "status": "delivered",
+      "total": 3.0
+     },
+     {
+      "createdAt": "2025-11-25T22:28:27Z",
+      "id": 961047,
+      "status": "delivered",
+      "total": 1124.1
+     },
+     {
+      "createdAt": "2025-11-23T02:39:13Z",
+      "id": 958028,
+      "status": "delivered",
+      "total": 3615.95
+     },
+     {
+      "createdAt": "2025-11-22T07:36:22Z",
+      "id": 957212,
+      "status": "delivered",
+      "total": 646.44
+     },
+     {
+      "createdAt": "2025-11-19T13:19:23Z",
+      "id": 954300,
+      "status": "delivered",
+      "total": 18.25
+     },
+     {
+      "createdAt": "2025-11-18T06:27:51Z",
+      "id": 952933,
+      "status": "cancelled",
+      "total": 91.92
+     },
+     {
+      "createdAt": "2025-11-16T09:21:33Z",
+      "id": 950907,
+      "status": "delivered",
+      "total": 539.56
+     },
+     {
+      "createdAt": "2025-11-12T15:38:26Z",
+      "id": 946950,
+      "status": "delivered",
+      "total": 2108.16
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 465,
+     "spent": 467146.56
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/67813": {
+   "body": {
+    "customer": {
+     "country": "HU",
+     "createdAt": "2022-05-04T08:41:04Z",
+     "email": "Kristina.Nova0067813@example.sk",
+     "firstName": "kristina",
+     "id": 67813,
+     "lastName": "nova",
+     "phone": "421689145097"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-12-24T10:21:18Z",
+      "id": 991722,
+      "status": "delivered",
+      "total": 400.31
+     },
+     {
+      "createdAt": "2025-05-06T22:28:20Z",
+      "id": 755782,
+      "status": "cancelled",
+      "total": 2817.69
+     },
+     {
+      "createdAt": "2023-10-25T18:19:40Z",
+      "id": 317076,
+      "status": "delivered",
+      "total": 9.89
+     },
+     {
+      "createdAt": "2023-10-11T12:16:41Z",
+      "id": 308425,
+      "status": "delivered",
+      "total": 67.43
+     },
+     {
+      "createdAt": "2021-07-31T19:27:36Z",
+      "id": 13422,
+      "status": "delivered",
+      "total": 1366.86
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 4,
+     "spent": 1844.49
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/71802": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-12-18T12:56:15Z",
+     "email": "Michal.Kovac0071802@example.cz",
+     "firstName": "michal",
+     "id": 71802,
+     "lastName": "kovac",
+     "phone": "421872195280"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-03T21:32:19Z",
+      "id": 904918,
+      "status": "delivered",
+      "total": 878.82
+     },
+     {
+      "createdAt": "2025-09-20T02:07:48Z",
+      "id": 890674,
+      "status": "delivered",
+      "total": 82.26
+     },
+     {
+      "createdAt": "2025-09-16T01:43:42Z",
+      "id": 886640,
+      "status": "delivered",
+      "total": 873.75
+     },
+     {
+      "createdAt": "2025-04-03T21:53:44Z",
+      "id": 724894,
+      "status": "delivered",
+      "total": 1618.9
+     },
+     {
+      "createdAt": "2025-02-07T04:36:39Z",
+      "id": 673725,
+      "status": "cancelled",
+      "total": 401.02
+     },
+     {
+      "createdAt": "2024-11-15T14:56:11Z",
+      "id": 600609,
+      "status": "delivered",
+      "total": 500.96
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 5,
+     "spent": 3954.69
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/75791": {
+   "body": {
+    "customer": {
+     "country": "UA",
+     "createdAt": "2024-12-24T15:57:31Z",
+     "email": "Monika.Oravec0075791@example.sk",
+     "firstName": "monika",
+     "id": 75791,
+     "lastName": "oravec",
+     "phone": "421792261048"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-05-20T17:24:28Z",
+      "id": 769028,
+      "status": "delivered",
+      "total": 3279.04
+     },
+     {
+      "createdAt": "2022-12-18T02:18:17Z",
+      "id": 154170,
+      "status": "delivered",
+      "total": 921.99
+     },
+     {
+      "createdAt": "2022-08-02T12:43:39Z",
+      "id": 100393,
+      "status": "delivered",
+      "total": 96.18
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 3,
+     "spent": 4297.21
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/7978": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2025-03-26T02:00:52Z",
+     "email": "Lukas.Simkova0007978@example.cz",
+     "firstName": "lukas",
+     "id": 7978,
+     "lastName": "simkova",
+     "phone": "421340362408"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-10-25T12:08:22Z",
+      "id": 927625,
+      "status": "delivered",
+      "total": 2516.48
+     },
+     {
+      "createdAt": "2025-05-31T05:40:59Z",
+      "id": 779123,
+      "status": "shipped",
+      "total": 1984.94
+     },
+     {
+      "createdAt": "2023-12-18T00:57:07Z",
+      "id": 350734,
+      "status": "delivered",
+      "total": 2670.35
+     },
+     {
+      "createdAt": "2023-11-26T11:00:53Z",
+      "id": 336720,
+      "status": "delivered",
+      "total": 561.97
+     },
+     {
+      "createdAt": "2022-09-18T17:47:29Z",
+      "id": 117510,
+      "status": "delivered",
+      "total": 306.71
+     },
+     {
+      "createdAt": "2021-11-19T02:19:44Z",
+      "id": 31277,
+      "status": "delivered",
+      "total": 1521.07
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 5,
+     "spent": 7576.58
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/79780": {
+   "body": {
+    "customer": {
+     "country": "SK",
+     "createdAt": "2024-06-18T22:29:55Z",
+     "email": "Pavol.Slobodova0079780@example.sk",
+     "firstName": "pavol",
+     "id": 79780,
+     "lastName": "slobodova",
+     "phone": "421874806920"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-11-16T21:57:42Z",
+      "id": 951451,
+      "status": "delivered",
+      "total": 1323.67
+     },
+     {
+      "createdAt": "2024-07-29T12:07:24Z",
+      "id": 511601,
+      "status": "delivered",
+      "total": 1629.31
+     },
+     {
+      "createdAt": "2024-07-04T11:08:51Z",
+      "id": 491908,
+      "status": "delivered",
+      "total": 791.03
+     },
+     {
+      "createdAt": "2024-02-13T19:11:48Z",
+      "id": 389369,
+      "status": "delivered",
+      "total": 2378.77
+     },
+     {
+      "createdAt": "2024-02-01T08:53:05Z",
+      "id": 381024,
+      "status": "delivered",
+      "total": 107.74
+     },
+     {
+      "createdAt": "2022-10-02T00:07:28Z",
+      "id": 122580,
+      "status": "delivered",
+      "total": 926.79
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 6,
+     "spent": 7157.31
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/83769": {
+   "body": {
+    "customer": {
+     "country": "HR",
+     "createdAt": "2024-01-18T05:31:02Z",
+     "email": "Peter.Gajdos0083769@example.cz",
+     "firstName": "peter",
+     "id": 83769,
+     "lastName": "gajdos",
+     "phone": "421621364388"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2025-06-15T10:34:00Z",
+      "id": 793922,
+      "status": "delivered",
+      "total": 1624.97
+     },
+     {
+      "createdAt": "2025-05-25T14:40:20Z",
+      "id": 773718,
+      "status": "delivered",
+      "total": 34.8
+     },
+     {
+      "createdAt": "2025-05-23T01:58:12Z",
+      "id": 771309,
+      "status": "delivered",
+      "total": 217.79
+     },
+     {
+      "createdAt": "2025-04-02T11:24:51Z",
+      "id": 723494,
+      "status": "delivered",
+      "total": 138.71
+     },
+     {
+      "createdAt": "2023-06-03T22:54:27Z",
+      "id": 234679,
+      "status": "shipped",
+      "total": 238.79
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 4,
+     "spent": 2016.27
+    }
+   },
+   "status": 200
+  },
+  "/api/customers/87758": {
+   "body": {
+    "customer": {
+     "country": "SI",
+     "createdAt": "2024-07-29T17:51:50Z",
+     "email": "Veronika.Markova0087758@example.sk",
+     "firstName": "veronika",
+     "id": 87758,
+     "lastName": "markova",
+     "phone": "421316682228"
+    },
+    "recentOrders": [
+     {
+      "createdAt": "2024-01-12T11:10:28Z",
+      "id": 367593,
+      "status": "delivered",
+      "total": 1563.56
+     }
+    ],
+    "spending": {
+     "deliveredOrders": 1,
+     "spent": 1563.56
+    }
+   },
+   "status": 200
+  }
+ }
+}

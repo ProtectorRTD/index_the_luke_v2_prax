@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Lab: requests')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <h1>Lab panel</h1>
+  <p>
+    <b>Requests</b> ·
+    <a href="/lab/statements">Most expensive statements</a> ·
+    <a href="/lab/indexes">Tables and indexes</a>
+  </p>
+  <div class="card">
+    The last requests to the shop, newest first, and the SQL each one ran. Open a request to see its
+    statements and the plan of any of them.
+    <form method="post" action="/lab/clear" style="margin-top: 8px"><button class="secondary">Clear</button></form>
+  </div>
+  <table>
+    <tr><th>#</th><th>Request</th><th class="num">Status</th><th class="num">Statements</th>
+      <th class="num">DB time, ms</th><th class="num">Total, ms</th></tr>
+    <tr th:each="t : ${traces}">
+      <td><a th:href="@{/lab/requests/{id}(id=${t.id})}" th:text="${t.id}"></a></td>
+      <td><a th:href="@{/lab/requests/{id}(id=${t.id})}" th:text="${t.method} + ' ' + ${t.uri}"></a></td>
+      <td class="num" th:text="${t.status}"></td>
+      <td class="num" th:text="${t.queryCount}"></td>
+      <td class="num" th:text="${t.dbTimeMs}"></td>
+      <td class="num" th:text="${t.durationMs}"></td>
+    </tr>
+    <tr th:if="${traces.isEmpty()}"><td colspan="6" class="quiet">No requests yet. Open a page of the shop.</td></tr>
+  </table>
+</main>
+</body>
+</html>

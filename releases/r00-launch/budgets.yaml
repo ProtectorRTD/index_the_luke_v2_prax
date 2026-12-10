@@ -1,0 +1,6 @@
+# Budgets are generous on purpose: a few times above a good solution, tens of times below the slow start.
+# To pass you have to find the real problem, not the perfect fix. The score shows how far you went.
+endpoints:
+  customer-page:
+    pages: {s: 300, m: 400}
+    statements: 3

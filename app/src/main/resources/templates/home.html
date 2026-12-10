@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Home')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <h1>Luke Shop admin</h1>
+  <div class="card">
+    <p>This is the back office of a small online shop. It works, but some pages are slow.
+      Each release brings new screens and new complaints from the people who use them.
+      Read <code>releases/&lt;release&gt;/RELEASE.md</code> to see what changed and what hurts.</p>
+    <p>The <a href="/lab">lab panel</a> shows every SQL statement each page ran, its plan, and the most
+      expensive statements overall.</p>
+  </div>
+  <div class="card">
+    <h2>Open a customer</h2>
+    <form class="inline" action="/customers" method="get">
+      <label>Customer id <input name="id" type="number" min="1" value="17" required></label>
+      <button>Open</button>
+    </form>
+  </div>
+</main>
+</body>
+</html>

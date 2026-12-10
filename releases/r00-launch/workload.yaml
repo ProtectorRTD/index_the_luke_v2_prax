@@ -1,0 +1,12 @@
+# What the checker sends to the shop for this release.
+# params: SQL that returns one row per request; {0}, {1}, ... in path take its columns.
+# weight: how often real users hit the endpoint; the score is the weighted sum of pages per request.
+endpoints:
+  - name: customer-page
+    path: /api/customers/{0}
+    weight: 10
+    # A few of the biggest customers (the first 1% place half of all orders) and ordinary ones.
+    params: |
+      SELECT id FROM customers
+      WHERE id IN (17, 64, 333) OR id % 3989 = 0
+      ORDER BY id LIMIT 25
