@@ -1,0 +1,22 @@
+# What the checker sends to the shop for this release.
+# params: SQL that returns one row per request; {0}, {1}, ... in path take its columns.
+# weight: how often real users hit the endpoint; the score is the weighted sum of pages per request.
+endpoints:
+  - name: unassigned-queue
+    path: /api/queue/unassigned
+    weight: 40
+    params: |
+      SELECT g FROM generate_series(1, 10) g
+
+  - name: agent-queue
+    path: /api/agents/{0}/queue
+    weight: 40
+    # Busy agents and quiet ones: assignments are skewed towards low ids.
+    params: |
+      SELECT a FROM unnest(ARRAY[1, 2, 3, 5, 8, 13, 21, 30, 34, 40]) a
+
+  - name: agent-load
+    path: /api/agents/load
+    weight: 20
+    params: |
+      SELECT g FROM generate_series(1, 10) g
