@@ -165,6 +165,7 @@ Connect as `lab`, not as `shop`: statements from `lab` do not count in the measu
 | Release | Book chapter | Status |
 | --- | --- | --- |
 | [R0 Launch](releases/r00-launch/RELEASE.md) | 1. Anatomy of an Index | ready |
+| [R1 Customer search](releases/r01-customer-search/RELEASE.md) | 2. The Where Clause: equals, concatenated keys | ready |
 
 ## 11. For authors
 

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Customer search')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <h1>Customer search</h1>
+  <div class="card">
+    <form class="inline" action="/search/customers" method="get"
+          hx-get="/search/customers" hx-target="#results" hx-select="#results" hx-push-url="true">
+      <label>Email <input name="email" th:value="${form.email}" size="32"></label>
+      <label>Phone <input name="phone" th:value="${form.phone}" size="14"></label>
+      <label>Last name <input name="lastName" th:value="${form.lastName}"></label>
+      <label>First name <input name="firstName" th:value="${form.firstName}"></label>
+      <label>Country
+        <select name="country">
+          <option value="">any</option>
+          <option th:each="c : ${ {'AT','BE','BG','CZ','DE','DK','ES','FI','FR','HR','HU','IE','IT','NL','PL','PT','RO','SE','SI','SK','UA'} }"
+                  th:value="${c}" th:text="${c}" th:selected="${c == form.country}"></option>
+        </select>
+      </label>
+      <button>Search</button>
+    </form>
+    <p class="quiet">Exact matches only. Try last name <code>novak</code>, first name <code>jana</code>.</p>
+  </div>
+  <div id="results">
+    <table th:if="${searched}">
+      <tr><th>Name</th><th>Email</th><th>Phone</th><th>Country</th><th></th></tr>
+      <tr th:each="h : ${hits}">
+        <td><a th:href="@{/customers/{id}(id=${h.id})}"
+               th:text="${#strings.capitalize(h.firstName)} + ' ' + ${#strings.capitalize(h.lastName)}"></a></td>
+        <td th:text="${h.email}"></td>
+        <td th:text="${h.phone}"></td>
+        <td th:text="${h.country}"></td>
+        <td><a th:href="@{/customers/{id}/tickets(id=${h.id})}">tickets</a></td>
+      </tr>
+      <tr th:if="${hits.isEmpty()}"><td colspan="5" class="quiet">Nobody found.</td></tr>
+    </table>
+    <p th:if="${searched and hits.size() == 50}" class="quiet">Showing the first 50.</p>
+  </div>
+</main>
+</body>
+</html>
