@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Orders')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <h1>Orders</h1>
+  <div class="grid">
+    <div class="card">
+      <h2 style="margin-top: 0">By number</h2>
+      <form class="inline" action="/orders" method="get">
+        <label>Order number <input name="number" th:value="${number}" placeholder="#830947"></label>
+        <button>Find</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2 style="margin-top: 0">By customer email</h2>
+      <form class="inline" action="/orders" method="get">
+        <label>Email <input name="email" th:value="${email}" size="30" list="emails" autocomplete="off"
+                            hx-get="/orders/suggest" hx-trigger="keyup changed delay:300ms" hx-target="#emails"
+                            hx-swap="outerHTML"></label>
+        <datalist id="emails"></datalist>
+        <button>Find</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2 style="margin-top: 0">By status and period</h2>
+      <form class="inline" action="/orders" method="get">
+        <label>Status
+          <select name="status">
+            <option th:each="s : ${statuses}" th:value="${s}" th:text="${s}" th:selected="${s == status}"></option>
+          </select>
+        </label>
+        <label>From <input type="date" name="from" th:value="${from}"></label>
+        <label>To <input type="date" name="to" th:value="${to}"></label>
+        <button>Show</button>
+      </form>
+    </div>
+  </div>
+  <div th:if="${shown != null}">
+    <h2 th:text="${shown}"></h2>
+    <p th:if="${count != null}" class="quiet">
+      <span th:text="${count}"></span> orders in this status and period. The newest 50 are below.
+    </p>
+    <table>
+      <tr><th>Order</th><th>Customer</th><th>Status</th><th>Created</th><th class="num">Total, €</th></tr>
+      <tr th:each="o : ${hits}">
+        <td th:text="'#' + ${o.id}"></td>
+        <td><a th:href="@{/customers/{id}(id=${o.customerId})}" th:text="${o.customerId}"></a></td>
+        <td><span class="tag" th:text="${o.status}"></span></td>
+        <td th:text="${#temporals.format(o.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+        <td class="num" th:text="${#numbers.formatDecimal(o.total, 1, 'COMMA', 2, 'POINT')}"></td>
+      </tr>
+      <tr th:if="${hits.isEmpty()}"><td colspan="5" class="quiet">Nothing found.</td></tr>
+    </table>
+  </div>
+</main>
+</body>
+</html>

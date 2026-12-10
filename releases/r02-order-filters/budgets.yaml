@@ -1,0 +1,13 @@
+endpoints:
+  order-by-number:
+    pages: {s: 10, m: 10}
+    statements: 1
+  orders-by-customer-email:
+    pages: {s: 200, m: 200}
+    statements: 1
+  orders-by-status-and-period:
+    pages: {s: 150, m: 150}
+    statements: 2
+  customer-email-suggest:
+    pages: {s: 400, m: 400}
+    statements: 1

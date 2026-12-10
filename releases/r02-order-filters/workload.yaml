@@ -1,0 +1,36 @@
+# What the checker sends to the shop for this release.
+# params: SQL that returns one row per request; {0}, {1}, ... in path take its columns.
+# weight: how often real users hit the endpoint; the score is the weighted sum of pages per request.
+endpoints:
+  - name: order-by-number
+    path: /api/orders/by-number/{0}
+    weight: 30
+    # Typed the way it is printed on invoices.
+    params: |
+      SELECT '#' || id FROM orders WHERE id % 50021 = 3 ORDER BY id LIMIT 20
+
+  - name: orders-by-customer-email
+    path: /api/orders/by-email?email={0}
+    weight: 20
+    # Customers dictate their email; agents type it in lower case.
+    params: |
+      SELECT lower(email) FROM customers WHERE id IN (17, 64) OR id % 4019 = 23 ORDER BY id LIMIT 20
+
+  - name: orders-by-status-and-period
+    path: /api/orders/by-status?status={0}&from={1}&to={2}
+    weight: 30
+    # Rare statuses over a month, a quarter, half a year, a year.
+    params: |
+      SELECT s, d::date, (d + p)::date
+      FROM (VALUES ('pending'), ('processing'), ('returned'), ('cancelled')) v(s)
+      CROSS JOIN (VALUES (date '2025-11-01', interval '29 days'), (date '2025-07-01', interval '91 days'),
+                         (date '2025-01-01', interval '180 days'), (date '2024-01-01', interval '365 days'),
+                         (date '2023-01-01', interval '365 days')) w(d, p)
+      ORDER BY 1, 2
+
+  - name: customer-email-suggest
+    path: /api/customers/suggest?q={0}
+    weight: 20
+    # What an agent has typed after a few letters.
+    params: |
+      SELECT left(lower(email), 9) FROM customers WHERE id % 4021 = 29 ORDER BY id LIMIT 20

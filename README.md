@@ -9,7 +9,8 @@ slow and fix it — with an index, a better query, or better code — without ch
 Nobody tells you which statement is the problem: the complaint, the lab panel and the plans are all you get.
 
 - Java 21, Spring Boot 3, Spring JDBC (no ORM: every statement is written by hand), Thymeleaf + htmx.
-- PostgreSQL 16 with fixed settings, so every machine gets the same plans.
+- PostgreSQL 16 with fixed settings and the `C.UTF-8` collation, so every machine gets the same plans and the
+  same sort order.
 - Deterministic data: 100k customers, 1M orders, 3M order lines, 500k support tickets at scale `s`; ten times
   more at scale `m`.
 
@@ -166,6 +167,7 @@ Connect as `lab`, not as `shop`: statements from `lab` do not count in the measu
 | --- | --- | --- |
 | [R0 Launch](releases/r00-launch/RELEASE.md) | 1. Anatomy of an Index | ready |
 | [R1 Customer search](releases/r01-customer-search/RELEASE.md) | 2. The Where Clause: equals, concatenated keys | ready |
+| [R2 Order filters](releases/r02-order-filters/RELEASE.md) | 2. The Where Clause: functions, ranges, LIKE, obfuscated conditions | ready |
 
 ## 11. For authors
 
