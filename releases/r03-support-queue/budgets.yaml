@@ -1,0 +1,10 @@
+endpoints:
+  unassigned-queue:
+    pages: {s: 100, m: 100}
+    statements: 2
+  agent-queue:
+    pages: {s: 100, m: 100}
+    statements: 1
+  agent-load:
+    pages: {s: 300, m: 3000}
+    statements: 1

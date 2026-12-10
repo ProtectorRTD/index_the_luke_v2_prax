@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Load per agent')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <p><a href="/queue">Unassigned</a> · <a href="/queue/load">Load per agent</a></p>
+  <h1>Load per agent</h1>
+  <p class="quiet">Open and pending tickets per agent.</p>
+  <table>
+    <tr><th>Agent</th><th>Tickets</th></tr>
+    <tr th:each="a : ${load}">
+      <td><a th:href="@{/queue/agents/{id}(id=${a.agentId})}" th:text="${a.agentId}"></a></td>
+      <td th:text="${a.tickets}"></td>
+    </tr>
+  </table>
+</main>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head(${agentId == null} ? 'Unassigned queue' : 'Queue of agent ' + ${agentId})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <p><a href="/queue">Unassigned</a> · <a href="/queue/load">Load per agent</a></p>
+  <h1 th:if="${agentId == null}">Unassigned queue</h1>
+  <h1 th:if="${agentId != null}">Queue of agent <span th:text="${agentId}"></span></h1>
+  <p th:if="${agentId == null}" class="quiet">
+    <span th:text="${count}"></span> open or pending tickets without an assignee. The 50 that waited longest:
+  </p>
+  <p th:if="${agentId != null}" class="quiet">Open and pending tickets, the 50 that waited longest:</p>
+  <table>
+    <tr><th>Ticket</th><th>Customer</th><th>Status</th><th>Priority</th><th>Subject</th><th>Created</th></tr>
+    <tr th:each="t : ${tickets}">
+      <td th:text="'#' + ${t.id}"></td>
+      <td><a th:href="@{/customers/{id}(id=${t.customerId})}" th:text="${t.customerId}"></a></td>
+      <td th:text="${t.status}"></td>
+      <td th:text="${t.priority}"></td>
+      <td th:text="${t.subject}"></td>
+      <td th:text="${#temporals.format(t.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+    </tr>
+    <tr th:if="${tickets.isEmpty()}"><td colspan="6" class="quiet">The queue is empty.</td></tr>
+  </table>
+</main>
+</body>
+</html>
