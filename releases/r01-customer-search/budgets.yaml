@@ -1,0 +1,16 @@
+endpoints:
+  search-by-email:
+    pages: {s: 20, m: 20}
+    statements: 1
+  search-by-phone:
+    pages: {s: 20, m: 20}
+    statements: 1
+  search-by-name:
+    pages: {s: 150, m: 1000}
+    statements: 1
+  search-by-name-in-country:
+    pages: {s: 60, m: 400}
+    statements: 1
+  customer-open-tickets:
+    pages: {s: 100, m: 100}
+    statements: 1

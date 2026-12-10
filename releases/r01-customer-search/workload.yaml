@@ -1,0 +1,33 @@
+# What the checker sends to the shop for this release.
+# params: SQL that returns one row per request; {0}, {1}, ... in path take its columns.
+# weight: how often real users hit the endpoint; the score is the weighted sum of pages per request.
+endpoints:
+  - name: search-by-email
+    path: /api/customers/search?email={0}
+    weight: 30
+    params: |
+      SELECT email FROM customers WHERE id % 4001 = 7 ORDER BY id LIMIT 20
+
+  - name: search-by-phone
+    path: /api/customers/search?phone={0}
+    weight: 20
+    params: |
+      SELECT phone FROM customers WHERE id % 4003 = 11 ORDER BY id LIMIT 20
+
+  - name: search-by-name
+    path: /api/customers/search?lastName={0}&firstName={1}
+    weight: 20
+    params: |
+      SELECT last_name, first_name FROM customers WHERE id % 4007 = 13 ORDER BY id LIMIT 20
+
+  - name: search-by-name-in-country
+    path: /api/customers/search?lastName={0}&firstName={1}&country={2}
+    weight: 10
+    params: |
+      SELECT last_name, first_name, country FROM customers WHERE id % 4013 = 17 ORDER BY id LIMIT 20
+
+  - name: customer-open-tickets
+    path: /api/customers/{0}/tickets?status=open
+    weight: 20
+    params: |
+      SELECT id FROM customers WHERE id IN (17, 64, 333) OR id % 3989 = 5 ORDER BY id LIMIT 20

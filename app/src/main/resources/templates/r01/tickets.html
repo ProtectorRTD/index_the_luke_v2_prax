@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Tickets of customer ' + ${customerId})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav}"></header>
+<main>
+  <p><a th:href="@{/customers/{id}(id=${customerId})}">← Customer page</a></p>
+  <h1>Tickets of customer <span th:text="${customerId}"></span></h1>
+  <p>
+    <a th:each="s : ${ {'open','pending','solved','closed'} }"
+       th:href="@{/customers/{id}/tickets(id=${customerId},status=${s})}"
+       th:text="${s}" th:class="${s == status} ? 'tag' : ''" style="margin-right: 12px"></a>
+  </p>
+  <table>
+    <tr><th>Ticket</th><th>Subject</th><th>Priority</th><th>Channel</th><th>Created</th></tr>
+    <tr th:each="t : ${tickets}">
+      <td th:text="'#' + ${t.id}"></td>
+      <td th:text="${t.subject}"></td>
+      <td th:text="${t.priority}"></td>
+      <td th:text="${t.channel}"></td>
+      <td th:text="${#temporals.format(t.createdAt, 'yyyy-MM-dd HH:mm')}"></td>
+    </tr>
+    <tr th:if="${tickets.isEmpty()}"><td colspan="5" class="quiet">No tickets in this status.</td></tr>
+  </table>
+</main>
+</body>
+</html>
